@@ -1,0 +1,38 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: #ffffff;
+  --foreground: #111111;
+}
+
+html, body {
+  color: var(--foreground);
+  background: var(--background);
+  -webkit-font-smoothing: antialiased;
+}
+
+@layer components {
+  .container-px {
+    @apply px-6 md:px-10 lg:px-16;
+  }
+  .section {
+    @apply mx-auto w-full max-w-container;
+  }
+  .eyebrow {
+    @apply text-gold font-semibold uppercase tracking-widest text-xs;
+  }
+  .h-display {
+    @apply font-display font-bold uppercase leading-[0.95] tracking-tight;
+  }
+  .btn-gold {
+    @apply inline-flex items-center justify-center gap-2 bg-gold text-white font-semibold uppercase tracking-widest text-xs px-6 py-4 hover:bg-gold-500 transition-colors;
+  }
+  .btn-outline {
+    @apply inline-flex items-center justify-center gap-2 border border-white/80 text-white font-semibold uppercase tracking-widest text-xs px-6 py-4 hover:bg-white hover:text-ink transition-colors;
+  }
+  .btn-outline-dark {
+    @apply inline-flex items-center justify-center gap-2 border border-ink text-ink font-semibold uppercase tracking-widest text-xs px-6 py-4 hover:bg-ink hover:text-white transition-colors;
+  }
+}
